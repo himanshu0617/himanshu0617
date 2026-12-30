@@ -7,7 +7,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=himanshu0617&label=Profile%20views&color=0e75b6&style=flat" alt="himanshu0617" /> </p>
 
-- 🔭 I’m currently working on **Portfolio**
+- 🔭 I’m currently working on **RAG Pipeline**
 
 - 🌱 I’m currently learning **React Native, Node.Js**
 
